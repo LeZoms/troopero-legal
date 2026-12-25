@@ -56,7 +56,7 @@
   <li>les statistiques de jeu anonymes, qui ne sont reliées à aucun compte : 2 ans au plus ;</li>
   <li>les preuves d'achat, que la loi française nous oblige à garder : 10 ans.</li>
 </ul>
-<p>En savoir plus : <a href="../confidentialite/">politique de confidentialité</a>.</p>
+<p>En savoir plus : <a href="../confidentialite/#fr">politique de confidentialité</a>.</p>
 </section>
 
 <hr>
@@ -69,8 +69,8 @@
 
 <h2>In the game (right away)</h2>
 <ol>
-  <li>On the home screen, open <strong>Menu</strong>, then <strong>Options</strong>.</li>
-  <li>At the bottom, tap <strong>Supprimer mon compte</strong> (delete my account).</li>
+  <li>On the home screen, open <strong>Menu</strong>, then <strong>Settings</strong> (“Options” when the game is in French).</li>
+  <li>At the bottom, tap <strong>Delete my account</strong> (“Supprimer mon compte” in French).</li>
   <li>Hold the red button for 3 seconds. You need an Internet connection. Your save is also deleted from the phone.</li>
 </ol>
 
@@ -82,7 +82,7 @@
   <li>your account and nickname;</li>
   <li>your save: level, soldiers, gear, cash, uranium and purchases;</li>
   <li>your friends, your place in your clan and your messages;</li>
-  <li>your score in this week's race.</li>
+  <li>your score in this week's Endless race.</li>
 </ul>
 <p>This is permanent: nothing can be restored afterwards. Server backups expire on their own within 30 days.</p>
 
@@ -96,5 +96,9 @@
 <p>Learn more: <a href="../confidentialite/#en">privacy policy</a>.</p>
 </section>
 </main>
+<script>
+// Sans ancre, un navigateur qui n'est pas en français arrive sur la partie anglaise.
+if (!location.hash && !/^fr/i.test(navigator.language)) location.replace("#en");
+</script>
 </body>
 </html>
