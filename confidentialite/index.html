@@ -32,12 +32,12 @@
 <p>Troopero est un jeu d'action pour téléphone (Android et iOS). Cette page explique quelles données le jeu utilise, pourquoi, avec qui elles sont partagées et comment exercer vos droits. Nous collectons le moins de données possible.</p>
 
 <h2>1. Qui est responsable</h2>
-<p>Le responsable du traitement est <strong>Zyouk studio</strong> (Ramzy ZEROUK EI, entrepreneur individuel, SIREN 932 124 043), France. Adresse et coordonnées complètes : <a href="../mentions-legales/">mentions légales</a>. Contact pour toute question sur vos données : <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>.</p>
+<p>Le responsable du traitement est <strong>Zyouk studio</strong> (Ramzy ZEROUK EI, entrepreneur individuel, SIREN 932 124 043), France. Adresse et coordonnées complètes : <a href="../mentions-legales/#fr">mentions légales</a>. Contact pour toute question sur vos données : <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>.</p>
 
 <h2>2. Les données que le jeu utilise</h2>
 
 <h3>2.1 Votre sauvegarde</h3>
-<p>Votre progression (niveaux, équipement, monnaies du jeu, réglages, pseudo choisi dans le jeu) est enregistrée <strong>sur votre appareil</strong>. Quand le téléphone est connecté à Internet, le jeu en envoie une copie à notre serveur, avec votre compte de jeu (2.3). Désinstaller le jeu efface la sauvegarde de l'appareil, pas cette copie : pour l'effacer aussi, <a href="../supprimer-compte/">supprimez votre compte</a>.</p>
+<p>Votre progression (niveaux, équipement, monnaies du jeu, réglages, pseudo choisi dans le jeu) est enregistrée <strong>sur votre appareil</strong>. Quand le téléphone est connecté à Internet, le jeu en envoie une copie à notre serveur, avec votre compte de jeu (2.3). Désinstaller le jeu efface la sauvegarde de l'appareil, pas cette copie : pour l'effacer aussi, <a href="../supprimer-compte/#fr">supprimez votre compte</a>.</p>
 
 <h3>2.2 Statistiques de jeu anonymes</h3>
 <p>Pour régler la difficulté, le jeu envoie à la fin de chaque partie un résumé de celle-ci :</p>
@@ -66,7 +66,7 @@
 </ul>
 <p>Votre profil (sauf le code ami), vos scores, votre clan, votre dernière connexion et le fait que vous êtes en train de jouer sont visibles par les autres joueurs. Vos messages sont lus par votre clan ou par vos amis, selon la discussion où vous les écrivez : n'y mettez rien de personnel.</p>
 <p>Comme pour toute connexion à Internet, notre serveur reçoit l'adresse IP de l'appareil. Nous ne l'enregistrons pas avec votre compte. Elle peut seulement apparaître dans un journal d'erreurs techniques, effacé au fur et à mesure.</p>
-<p>Vous pouvez supprimer votre compte depuis les options du jeu, ou par e-mail : <a href="../supprimer-compte/">comment faire</a>.</p>
+<p>Vous pouvez supprimer votre compte depuis les options du jeu, ou par e-mail : <a href="../supprimer-compte/#fr">comment faire</a>.</p>
 
 <h3>2.4 Publicités <span class="futur">(quand elles seront disponibles)</span></h3>
 <p>Le jeu proposera des publicités <strong>que vous choisissez de regarder</strong> en échange d'une récompense. Elles seront fournies par <strong>Google AdMob</strong>. Rien n'est envoyé à AdMob avant que vous touchiez un bouton de publicité. Pour afficher et mesurer une publicité, AdMob utilise l'identifiant publicitaire de l'appareil, l'adresse IP (qui donne une position approximative), vos actions sur la publicité et des informations techniques sur l'appareil et l'application.</p>
@@ -159,7 +159,7 @@
   <li>a random account identifier generated on your device, the date the account was created and the date you accepted the rules;</li>
   <li>the copy of your progress: level, gear, in-game currencies, items obtained;</li>
   <li>your profile: nickname, avatar and frame, friend code, level, trophies, your soldier's power and color;</li>
-  <li>your scores: race, clan raid and Total War;</li>
+  <li>your scores: Endless race, clan raid and Total war;</li>
   <li>when you were last online, and whether you are currently playing;</li>
   <li>your friends, your friend requests, the players you block, the emojis you send, your clan and the messages you write to your clan and to your friends;</li>
   <li>reports you make or receive (moderation), with a copy of the reported message;</li>
@@ -226,5 +226,9 @@
 <p>We will update this page when the game changes, especially when ads arrive. The date at the top shows the latest version. If something important changes, the game will let you know.</p>
 </section>
 </main>
+<script>
+// Sans ancre, un navigateur qui n'est pas en français arrive sur la partie anglaise.
+if (!location.hash && !/^fr/i.test(navigator.language)) location.replace("#en");
+</script>
 </body>
 </html>

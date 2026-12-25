@@ -55,7 +55,7 @@
 <p>Tu penses que nous nous sommes trompés ? Écris à <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a> avec ton pseudo : nous relirons la décision.</p>
 
 <h2>Bon à savoir</h2>
-<p>Troopero n'est pas destiné aux enfants de moins de 13 ans. Le jeu est édité par <strong>Zyouk studio</strong>, en France : le droit français s'applique, sans te retirer les droits que la loi de ton pays te donne. Si ce règlement change de façon importante, le jeu te le dira. À lire aussi : <a href="../confidentialite/">politique de confidentialité</a> et <a href="../mentions-legales/">mentions légales</a>.</p>
+<p>Troopero n'est pas destiné aux enfants de moins de 13 ans. Le jeu est édité par <strong>Zyouk studio</strong>, en France : le droit français s'applique, sans te retirer les droits que la loi de ton pays te donne. Si ce règlement change de façon importante, le jeu te le dira. À lire aussi : <a href="../confidentialite/#fr">politique de confidentialité</a> et <a href="../mentions-legales/#fr">mentions légales</a>.</p>
 </section>
 
 <hr>
@@ -80,8 +80,8 @@
 
 <h2>If someone breaks these rules</h2>
 <ul>
-  <li>Tap their message, then <strong>Signaler</strong> (Report): the team receives it with its text.</li>
-  <li><strong>Bloquer</strong> (Block) hides their messages for you.</li>
+  <li>Tap their message, then <strong>Report</strong>: the team receives it with its text.</li>
+  <li><strong>Block</strong> hides their messages for you.</li>
   <li>In a clan, the leader and officers can delete a message.</li>
   <li>For a nickname, a clan or a serious case, write to <a href="mailto:contact.troopero@gmail.com">contact.troopero@gmail.com</a>.</li>
 </ul>
@@ -94,5 +94,9 @@
 <p>Troopero is not intended for children under 13. The game is published by <strong>Zyouk studio</strong>, in France: French law applies, without taking away the rights your own country's law gives you. If these rules change significantly, the game will tell you. See also: <a href="../confidentialite/#en">privacy policy</a> and <a href="../mentions-legales/#en">legal notice</a>.</p>
 </section>
 </main>
+<script>
+// Sans ancre, un navigateur qui n'est pas en français arrive sur la partie anglaise.
+if (!location.hash && !/^fr/i.test(navigator.language)) location.replace("#en");
+</script>
 </body>
 </html>

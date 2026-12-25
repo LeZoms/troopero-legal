@@ -50,7 +50,7 @@ Contact : <a href="https://support.github.com">support.github.com</a></p>
 <p>Pour un litige lié à un achat, vous pouvez recourir gratuitement à un médiateur de la consommation : <span class="futur">à compléter</span>.</p>
 
 <h2>Données personnelles</h2>
-<p>Voir la <a href="../confidentialite/">politique de confidentialité</a>.</p>
+<p>Voir la <a href="../confidentialite/#fr">politique de confidentialité</a>.</p>
 </section>
 
 <hr>
@@ -81,5 +81,9 @@ Contact: <a href="https://support.github.com">support.github.com</a></p>
 <p>See the <a href="../confidentialite/#en">privacy policy</a>.</p>
 </section>
 </main>
+<script>
+// Sans ancre, un navigateur qui n'est pas en français arrive sur la partie anglaise.
+if (!location.hash && !/^fr/i.test(navigator.language)) location.replace("#en");
+</script>
 </body>
 </html>
